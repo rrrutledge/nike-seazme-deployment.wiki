@@ -15,6 +15,6 @@ Prioritize feature roadmap.
 Talks to submit to the Fall InnerSource summit
 * Open sourcing your inner sourcing.
 
-What models/approaches do we use to show the progression and success of inner source?
+What models/approaches do we use to show data on the  progression and success of inner source?
 
-How does SeazMe relate to the Bitergia suite?
+How does SeazMe relate to the Bitergia suite (ideal)?
