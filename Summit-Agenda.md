@@ -8,9 +8,10 @@ Define how collaboration happens on SeazMe
 * How are trusted committers chosen/managed.
 
 Prioritize documentation to do.
-* What is SeazMe?
-* Why is it important?
+* What is SeazMe? Why is it important?
+  * Silona to write a wiki article base on the [AWS press release format](https://medium.com/bluesoft-labs/try-an-internal-press-release-before-starting-new-products-867703682934)
 * How do I set it up?
+  * Loren to document the steps in MD to get data hub set up.
 
 Prioritize feature roadmap.
 * Reflected externally.
