@@ -18,3 +18,5 @@ Talks to submit to the Fall InnerSource summit
 What models/approaches do we use to show data on the  progression and success of inner source?
 
 How does SeazMe relate to the Bitergia suite (ideal)?
+
+What will happen with open sourcing the deployment scripts?
