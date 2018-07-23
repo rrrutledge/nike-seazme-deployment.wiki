@@ -8,6 +8,9 @@ Define how collaboration happens on SeazMe
 * How are trusted committers chosen/managed.
 
 Prioritize documentation to do.
+* What is SeazMe?
+* Why is it important?
+* How do I set it up?
 
 Prioritize feature roadmap.
 * Reflected externally.
