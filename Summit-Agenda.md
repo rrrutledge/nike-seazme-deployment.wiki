@@ -13,7 +13,7 @@ Prioritize documentation to do.
 * How do I set it up?
   * Loren to document the steps in MD to get data hub set up.
 
-Prioritize feature roadmap.
+Prioritize feature roadmap ([backlog](https://github.com/paypal/seazme/wiki/BackLog)).
 * Reflected externally.
 
 Talks to submit to the Fall InnerSource summit
